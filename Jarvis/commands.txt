@@ -1,0 +1,109 @@
+📄 JARVIS Commands Guide
+💬 General Conversation
+Hello
+Hi
+Good morning
+Good evening
+How are you?
+Who are you?
+Tell me a joke
+
+🧠 AI Questions
+What is Artificial Intelligence?
+Explain Quantum Computing.
+Write a Python program to reverse a string.
+Who invented the computer?
+How does Wi-Fi work?
+
+🌦️ Weather
+What is the weather?
+What's the temperature?
+Weather in London
+Weather in New York
+Temperature in Tokyo
+Weather in Mumbai
+
+💾 Memory
+
+Save information:
+
+Remember my name is Lava
+Remember my favorite color is Blue
+Remember my birthday is 24 July
+Remember my city is Ahmedabad
+Remember my pet is Bruno
+
+Recall information:
+
+What is my name?
+What is my favorite color?
+What is my birthday?
+What is my city?
+What is my pet?
+
+📋 Clipboard
+Copy clipboard
+Read clipboard
+What's in my clipboard?
+Paste clipboard
+
+🖥️ System Commands
+Open Notepad
+Open Calculator
+Open Paint
+Open Command Prompt
+Open Chrome
+Open Edge
+Open File Explorer
+
+❌ Exit
+Exit
+Quit
+Shutdown
+
+🎤 Example Conversation
+You:
+Hello
+
+Jarvis:
+Hello Sir.
+
+-----------------------
+
+You:
+What is the weather?
+
+Jarvis:
+It is currently 31 degrees Celsius...
+
+-----------------------
+
+You:
+Remember my favorite game is Minecraft.
+
+Jarvis:
+I will remember that, Sir.
+
+-----------------------
+
+You:
+What is my favorite game?
+
+Jarvis:
+Your favorite game is Minecraft.
+
+-----------------------
+
+You:
+Open Notepad
+
+Jarvis:
+Opening Notepad.
+
+-----------------------
+
+You:
+Who invented Python?
+
+Jarvis:
+Python was created by Guido van Rossum...
